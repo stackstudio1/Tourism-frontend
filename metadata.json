@@ -1,0 +1,6 @@
+{
+  "name": "ISKCON Ghaziabad – Sri Sri Radha Madan Mohan Mandir Heritage Archive",
+  "description": "Explore the historical journey, Gaudiya Vaishnava philosophy, Jaipur sandstone architecture, presiding deities, daily worship schedule, and cultural heritage of ISKCON Sri Sri Radha Madan Mohan Temple, Raj Nagar, Ghaziabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

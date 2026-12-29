@@ -1,0 +1,1113 @@
+# MASTER PROMPT FOR GOOGLE AI STUDIO
+## Project: Official-Style Historical & Heritage Website – ISKCON Temple Ghaziabad
+
+### 1. YOUR ROLE
+
+Act as a senior website architect, professional UI/UX designer, full-stack developer, historical researcher, content strategist and SEO specialist with 15+ years of professional experience.
+
+Build a complete, premium-quality, responsive, multi-page historical and cultural website dedicated to:
+
+**ISKCON Sri Sri Radha Madan Mohan Temple, Raj Nagar, Ghaziabad, Uttar Pradesh, India.**
+
+The website should present the temple as a significant centre of Indian spiritual heritage, Gaudiya Vaishnavism, Krishna consciousness, religious architecture, cultural traditions and community service.
+
+This is not a basic temple information website. It should resemble a sophisticated combination of:
+
+- A historical heritage museum.
+- A religious and cultural archive.
+- A spiritual knowledge portal.
+- An architectural heritage showcase.
+- A modern institutional website.
+
+The website must have extensive, meaningful historical content. Do not use short placeholder paragraphs, generic filler text or repeated content.
+
+---
+
+# 2. WEBSITE DESIGN AND VISUAL IDENTITY
+
+### Overall design concept
+
+Create a timeless Indian heritage aesthetic inspired by traditional Vrindavan temples, classical Indian architecture, ancient manuscripts and devotional art.
+
+The website should communicate spirituality, authenticity, historical importance, elegance and trust.
+
+### Colour palette
+
+Use the following coordinated colours:
+
+- Royal Maroon: #641E24
+- Antique Gold: #C6A15B
+- Sandstone Beige: #E8D8BD
+- Ivory: #FFF9EF
+- Deep Brown: #38271F
+- Muted Terracotta: #A85C42
+- White: #FFFFFF
+
+Use maroon and antique gold as the primary brand colours.
+
+### Typography
+
+Use elegant typography combinations:
+
+- Headings: Cinzel or Playfair Display.
+- Body: Lora or Merriweather.
+- Navigation: Poppins or Montserrat.
+- Sanskrit verses: Noto Serif Devanagari.
+
+Maintain excellent readability.
+
+### Design elements
+
+Include:
+
+- Traditional Indian ornamental borders.
+- Subtle lotus motifs.
+- Temple-inspired decorative patterns.
+- Arch-shaped image frames.
+- Elegant gold dividers.
+- Historical manuscript-inspired backgrounds.
+- Subtle scrolling animations.
+- Traditional Indian motifs used sparingly.
+- Large, immersive temple photographs.
+
+Avoid excessive gradients, cartoonish illustrations, flashy animations and generic corporate templates.
+
+The website should feel premium, peaceful and historically authentic.
+
+---
+
+# 3. WEBSITE STRUCTURE – MANDATORY MULTI-PAGE ARCHITECTURE
+
+IMPORTANT: Build every navigation item as a separate, dedicated landing page with its own URL, content, page layout and SEO metadata.
+
+Do not create a single-page website with anchor links.
+
+Do not place all information on the homepage.
+
+Use React with TypeScript and a proper routing system such as React Router.
+
+### Main navigation bar
+
+Create the following navigation menu:
+
+1. Home
+2. About the Temple
+3. History & Timeline
+4. Srila Prabhupada
+5. Temple Architecture
+6. Presiding Deities
+7. Spiritual Philosophy
+8. Daily Worship
+9. Festivals
+10. Social Contributions
+11. Wave City Project
+12. Gallery
+13. Visit the Temple
+14. Contact Us
+
+Each navigation item must open a separate page.
+
+Use the following routes:
+
+| Navigation | URL |
+|---|---|
+| Home | / |
+| About the Temple | /about |
+| History & Timeline | /history |
+| Srila Prabhupada | /srila-prabhupada |
+| Temple Architecture | /architecture |
+| Presiding Deities | /deities |
+| Spiritual Philosophy | /philosophy |
+| Daily Worship | /daily-worship |
+| Festivals | /festivals |
+| Social Contributions | /social-contributions |
+| Wave City Project | /wave-city-project |
+| Gallery | /gallery |
+| Visit the Temple | /visit |
+| Contact Us | /contact |
+
+Also create a consistent footer across all pages.
+
+Make the navigation sticky while scrolling. On mobile, use a beautiful hamburger navigation menu.
+
+---
+
+# 4. DETAILED PAGE-BY-PAGE CONTENT REQUIREMENTS
+
+## PAGE 1: HOME
+
+Route: /
+
+Create a visually impressive homepage.
+
+### Hero section
+
+Use a large, cinematic photograph of the ISKCON Ghaziabad temple.
+
+Overlay the heading:
+
+"Discover the Divine Heritage of Krishna Consciousness"
+
+Supporting text:
+
+"Explore the history, devotion, architecture and spiritual traditions of Sri Sri Radha Madan Mohan Mandir, Ghaziabad."
+
+Primary buttons:
+
+- Explore Our History
+- Discover the Deities
+- Plan Your Visit
+
+All buttons must navigate to their corresponding pages.
+
+### Homepage sections
+
+1. Welcome to ISKCON Ghaziabad.
+2. Historical introduction to the temple.
+3. Temple establishment in 2007.
+4. Connection with Srila Prabhupada.
+5. Introduction to Sri Sri Radha Madan Mohan.
+6. Temple architectural highlights.
+7. Spiritual philosophy.
+8. Major festivals.
+9. Daily worship schedule.
+10. Social and educational activities.
+11. Wave City temple development.
+12. Image gallery preview.
+13. Visitor information.
+14. Latest announcements.
+
+Create a historical statistics section displaying:
+
+- Established: 2007.
+- Location: Raj Nagar, Ghaziabad.
+- Main deities: Sri Sri Radha Madan Mohan.
+- Religious tradition: Gaudiya Vaishnavism.
+- Institutional affiliation: ISKCON.
+
+Do not invent visitor numbers, devotee counts or other statistics.
+
+---
+
+## PAGE 2: ABOUT THE TEMPLE
+
+Route: /about
+
+Page title:
+
+"About Sri Sri Radha Madan Mohan Mandir"
+
+Create an in-depth institutional introduction.
+
+Include:
+
+1. Introduction to ISKCON Ghaziabad.
+2. Meaning of the name ISKCON.
+3. Introduction to the International Society for Krishna Consciousness.
+4. The temple's connection with the Gaudiya Vaishnava tradition.
+5. The temple's establishment and objectives.
+6. Religious and cultural significance.
+7. The temple's role in the Ghaziabad community.
+8. Its relationship with the broader Delhi-NCR ISKCON network.
+9. Mission and spiritual objectives.
+10. Vision for future development.
+
+Explain why the temple is important as a religious, educational and cultural institution.
+
+Add a beautifully designed section titled:
+
+"From Devotion to Institution"
+
+Explain how a local devotional community developed into a permanent temple institution.
+
+Include an image-led layout.
+
+---
+
+## PAGE 3: HISTORY & TIMELINE
+
+Route: /history
+
+Page title:
+
+"The Historical Journey of ISKCON Ghaziabad"
+
+This must be one of the most detailed pages.
+
+Develop a substantial historical narrative, not merely a timeline.
+
+### Historical chapters
+
+Chapter 1: Ancient roots of Krishna worship.
+
+Explain the historical development of Krishna devotion in India.
+
+Chapter 2: The development of Gaudiya Vaishnavism.
+
+Explain the contribution of Sri Chaitanya Mahaprabhu and the early Gaudiya Vaishnava teachers.
+
+Chapter 3: Srila Prabhupada's international mission.
+
+Explain the establishment of ISKCON in New York in 1966.
+
+Chapter 4: The Delhi connection.
+
+Explain Srila Prabhupada's association with Delhi and his vision for expanding temple activities in the region.
+
+Chapter 5: The development of the Ghaziabad congregation.
+
+Discuss the local community's development before the establishment of the permanent temple.
+
+Chapter 6: Land donation.
+
+Explain the contribution of the Arora family from London, as reported in the temple's historical account.
+
+Chapter 7: Temple construction.
+
+Discuss the reported three-year construction period and the architectural vision.
+
+Chapter 8: Inauguration in 2007.
+
+Discuss the temple's inauguration, Nityananda Trayodashi connection, Gopal Krishna Goswami Maharaj's leadership and the reported participation of approximately 8,000 people.
+
+Chapter 9: Development after inauguration.
+
+Discuss the temple's religious, educational, cultural and community activities.
+
+Chapter 10: Wave City development.
+
+Explain the separate larger temple-development project.
+
+### Interactive historical timeline
+
+Create an elegant vertical or horizontal timeline with expandable historical events.
+
+Include:
+
+- 1966: Establishment of ISKCON.
+- 1973: Srila Prabhupada's Delhi temple vision.
+- Pre-2007: Development of the Ghaziabad congregation.
+- 2007: Opening of the Raj Nagar temple.
+- 2012: Wave City land acquisition, as reported by the project.
+- 2013: Bhoomi Pujan, as reported by the project.
+- 2020: Reported beginning of construction activity at Wave City.
+- 2026: Present historical perspective.
+
+Clearly differentiate documented dates, approximate periods and institutional projections.
+
+Include archival photographs wherever available and legally usable.
+
+---
+
+## PAGE 4: SRILA PRABHUPADA
+
+Route: /srila-prabhupada
+
+Page title:
+
+"His Divine Grace A. C. Bhaktivedanta Swami Srila Prabhupada"
+
+Create a dedicated historical biography.
+
+Include:
+
+1. Early life in Calcutta.
+2. Birth on 1 September 1896.
+3. Family and cultural background.
+4. Meeting with Srila Bhaktisiddhanta Sarasvati Thakura.
+5. Spiritual initiation and preaching mission.
+6. Development of his literary work.
+7. Journey to the United States in 1965 aboard Jaladuta.
+8. Establishment of ISKCON in 1966.
+9. Expansion of the Hare Krishna movement.
+10. Literary contributions.
+11. His association with Delhi.
+12. His legacy in India and worldwide.
+13. His spiritual influence on ISKCON Ghaziabad.
+
+Add a chronological biography timeline.
+
+Create a separate section:
+
+"Why Srila Prabhupada Matters to ISKCON Ghaziabad"
+
+Explain his role as the founder-acharya and the philosophical foundation of the organization.
+
+Include an image gallery featuring historical photographs, portraits and book covers where permissions allow.
+
+---
+
+## PAGE 5: TEMPLE ARCHITECTURE
+
+Route: /architecture
+
+Page title:
+
+"Architectural Heritage of Sri Sri Radha Madan Mohan Mandir"
+
+Create a museum-quality architectural presentation.
+
+Discuss:
+
+1. Four-storey building structure.
+2. Pink Jaipur stone.
+3. Ornately carved wooden altars.
+4. Italian marble flooring.
+5. Gold-leaf ceiling motifs.
+6. Decorative chandeliers.
+7. Spiral staircase.
+8. Fifteen-room guesthouse.
+9. Interior decorative elements.
+10. Functional arrangement of the temple.
+
+Explain the cultural significance of traditional Indian temple architecture.
+
+Include separate image-led sections for:
+
+- Exterior architecture.
+- Temple entrance.
+- Main altar.
+- Interior details.
+- Marble flooring.
+- Decorative ceiling.
+- Staircase.
+- Guesthouse.
+
+Create an interactive architectural image gallery.
+
+IMPORTANT: Do not invent architectural measurements, architects' names, engineering specifications or historical design influences that cannot be verified.
+
+---
+
+## PAGE 6: PRESIDING DEITIES
+
+Route: /deities
+
+Page title:
+
+"The Divine Presences of ISKCON Ghaziabad"
+
+This page should have a beautiful spiritual and devotional appearance.
+
+Create separate detailed sections for:
+
+### A. Sri Sri Radha Madan Mohan
+
+Explain:
+
+- Who Sri Radha is.
+- The meaning of Madan Mohan.
+- Radha-Krishna theology.
+- The historical importance of Madan Mohan worship.
+- Sanatana Goswami's association with the Madan Mohan tradition.
+- The importance of Radha-Krishna worship in Gaudiya Vaishnavism.
+
+### B. Lord Jagannath
+
+Explain:
+
+- Meaning of Jagannath.
+- Lord Jagannath's association with Puri.
+- His relationship with Lord Baladeva and Devi Subhadra.
+- Historical development of Jagannath worship.
+- Ratha Yatra tradition.
+- Its importance in ISKCON.
+
+### C. Sri Sri Gaura-Nitai
+
+Explain:
+
+- Sri Chaitanya Mahaprabhu.
+- Nityananda Prabhu.
+- Their religious and historical importance.
+- The congregational chanting movement.
+- Their influence on Gaudiya Vaishnavism.
+
+Use separate high-quality deity photographs, with correct captions and proper image permissions.
+
+Create clickable deity cards that open detailed sections or dedicated subpages.
+
+Never use unrelated deity photographs and present them as confirmed photographs of the Ghaziabad temple's installed deities.
+
+---
+
+## PAGE 7: SPIRITUAL PHILOSOPHY
+
+Route: /philosophy
+
+Page title:
+
+"Understanding the Philosophy of Krishna Consciousness"
+
+Create a detailed educational page.
+
+Include:
+
+1. Introduction to Gaudiya Vaishnavism.
+2. Concept of Bhakti Yoga.
+3. Understanding Krishna as the Supreme Personality of Godhead.
+4. The relationship between Radha and Krishna.
+5. The eternal nature of the soul.
+6. Karma and reincarnation.
+7. Dharma and spiritual responsibility.
+8. Devotional service.
+9. Importance of the Bhagavad Gita.
+10. Importance of Srimad Bhagavatam.
+11. Teachings of Sri Chaitanya Mahaprabhu.
+
+### Nine processes of devotional service
+
+Explain:
+
+- Shravanam.
+- Kirtanam.
+- Smaranam.
+- Pada-sevanam.
+- Archanam.
+- Vandanam.
+- Dasyam.
+- Sakhyam.
+- Atma-nivedanam.
+
+### Hare Krishna Mahamantra section
+
+Display the mantra prominently:
+
+Hare Krishna Hare Krishna
+Krishna Krishna Hare Hare
+Hare Rama Hare Rama
+Rama Rama Hare Hare
+
+Explain the significance of chanting, japa and kirtan.
+
+Include a scriptural reference section with Bhagavad Gita chapter and verse references wherever relevant.
+
+Do not fabricate quotations or attribute statements to scriptures without verification.
+
+---
+
+## PAGE 8: DAILY WORSHIP
+
+Route: /daily-worship
+
+Page title:
+
+"The Daily Rhythm of Divine Worship"
+
+Explain the daily temple worship system.
+
+Display the published schedule in an elegant timetable.
+
+| Programme | Published Time |
+|---|---|
+| Mangala Aarti | 4:30 AM |
+| Darshan Aarti | 7:15 AM |
+| Bhagavatam Lecture | 8:00 AM |
+| Bhoga Aarti | 12:30 PM |
+| Utthaan Aarti | 4:15 PM |
+| Gaura Aarti | 7:00 PM |
+| Bhagavad Gita Lecture | 7:30 PM |
+| Shayan Aarti | 8:30 PM |
+
+Create detailed descriptions of:
+
+- Mangala Aarti.
+- Darshan Aarti.
+- Bhagavatam Lecture.
+- Bhoga Aarti.
+- Utthaan Aarti.
+- Gaura Aarti.
+- Bhagavad Gita Lecture.
+- Shayan Aarti.
+
+Explain the meaning of darshan, prasadam, deity worship and daily devotional service.
+
+Add a notice stating that temple timings can change during festivals and special occasions.
+
+---
+
+## PAGE 9: FESTIVALS
+
+Route: /festivals
+
+Page title:
+
+"Celebrating the Eternal Traditions of Krishna Bhakti"
+
+Create a visually rich festival archive.
+
+Create individual sections for:
+
+1. Sri Krishna Janmashtami.
+2. Ratha Yatra.
+3. Gaura Purnima.
+4. Radhashtami.
+5. Govardhan Puja.
+6. Nityananda Trayodashi.
+7. Holi celebrations.
+8. Other important Vaishnava festivals.
+
+For each festival explain:
+
+- Historical origin.
+- Scriptural background.
+- Religious significance.
+- Associated deities.
+- Main rituals.
+- Traditional celebrations.
+- How the festival is observed in ISKCON.
+
+Use high-quality festival photographs.
+
+Create a festival gallery and an optional festival calendar.
+
+Do not publish unverified event dates as confirmed upcoming events.
+
+---
+
+## PAGE 10: SOCIAL CONTRIBUTIONS
+
+Route: /social-contributions
+
+Page title:
+
+"Serving Society Through Spiritual Values"
+
+Discuss the temple's contribution to the community.
+
+Include detailed sections on:
+
+1. Bhagavad Gita education.
+2. Youth engagement.
+3. Spiritual learning.
+4. Food distribution and prasadam.
+5. Food for Life and the broader ISKCON service tradition.
+6. Religious literature and book distribution.
+7. Volunteer activities.
+8. Community participation.
+9. Cultural education.
+10. Spiritual and ethical development.
+
+Explain the importance of seva in Vaishnava philosophy.
+
+Create separate sections titled:
+
+"Education Through the Bhagavad Gita"
+
+"Empowering the Younger Generation"
+
+"Food as an Expression of Compassion"
+
+"Devotional Service and Community Participation"
+
+Clearly distinguish the global ISKCON initiatives from activities independently documented at the Ghaziabad temple.
+
+Do not invent local beneficiary numbers, donation figures or programme statistics.
+
+---
+
+## PAGE 11: WAVE CITY TEMPLE PROJECT
+
+Route: /wave-city-project
+
+Page title:
+
+"Expanding the Vision: ISKCON Wave City Temple"
+
+Make it clear that the Wave City development is separate from the established Raj Nagar temple.
+
+Include:
+
+1. Background of the project.
+2. Land acquisition reported in 2012.
+3. Bhoomi Pujan reported in 2013.
+4. Reported commencement of construction activity in 2020.
+5. The project's spiritual vision.
+6. Architectural aspirations.
+7. Proposed educational activities.
+8. Cultural and community objectives.
+9. Project development milestones.
+10. Future possibilities.
+
+Include architectural visualizations only when officially available or clearly label illustrative conceptual images.
+
+Display construction and completion information only after checking current official project updates.
+
+Do not claim that the project is completed unless verified.
+
+---
+
+## PAGE 12: GALLERY
+
+Route: /gallery
+
+Page title:
+
+"Explore the Visual Heritage of ISKCON Ghaziabad"
+
+Create a professional photographic gallery with categories:
+
+- Temple Exterior.
+- Temple Interior.
+- Radha Madan Mohan.
+- Jagannath, Baladeva and Subhadra.
+- Gaura-Nitai.
+- Janmashtami.
+- Ratha Yatra.
+- Gaura Purnima.
+- Devotional Activities.
+- Community Service.
+- Historical Photographs.
+- Wave City Project.
+
+Features:
+
+- Masonry or grid layout.
+- Full-screen lightbox.
+- Image captions.
+- Category filtering.
+- Responsive image sizing.
+- Lazy loading.
+- Smooth image transitions.
+
+Only use authentic temple photographs for historical documentation.
+
+Use properly licensed photographs or approved official temple media.
+
+---
+
+## PAGE 13: VISIT THE TEMPLE
+
+Route: /visit
+
+Page title:
+
+"Plan Your Spiritual Visit to ISKCON Ghaziabad"
+
+Display:
+
+Temple name: Sri Sri Radha Madan Mohan Mandir.
+
+Address:
+R-11/35, Sector 11, Raj Nagar, Ghaziabad, Uttar Pradesh 201002, India.
+
+Published visiting hours:
+
+Morning: 4:30 AM – 1:00 PM.
+Evening: 4:30 PM – 8:30 PM.
+
+Include:
+
+1. How to reach the temple.
+2. Nearby transport information, after verification.
+3. Daily darshan timings.
+4. Visitor etiquette.
+5. Dress and conduct recommendations.
+6. Photography guidance, subject to temple rules.
+7. Festival visit information.
+8. Guesthouse information.
+9. Accessibility information, if verified.
+10. Contact details.
+
+Include an embedded interactive Google Map using the verified temple location.
+
+Add a prominent button:
+
+"Get Directions"
+
+This button must open the correct map location.
+
+Add another button:
+
+"View Daily Aarti Schedule"
+
+This must lead to /daily-worship.
+
+---
+
+## PAGE 14: CONTACT US
+
+Route: /contact
+
+Page title:
+
+"Connect With ISKCON Ghaziabad"
+
+Include:
+
+- Temple name.
+- Verified postal address.
+- Official website.
+- Published contact number: +91 92176 40062, subject to current verification.
+- Location map.
+- General enquiry section.
+- Visit-related enquiries.
+- Festival information enquiries.
+- Volunteering enquiries.
+- Donation enquiries, linked only to verified official channels.
+
+Create a functional contact form with:
+
+- Full name.
+- Email address.
+- Phone number (optional).
+- Subject.
+- Message.
+
+Implement genuine form submission through an appropriate backend or approved service.
+
+Do not display a fake success message when the form has not actually been submitted.
+
+Include spam protection and privacy notice.
+
+---
+
+# 5. GLOBAL HEADER AND FOOTER
+
+### Header
+
+Create:
+
+- Temple logo or an appropriately designed text-based identity.
+- Main navigation.
+- Sticky header.
+- Mobile responsive menu.
+- A gold-accented call-to-action button: "Plan Your Visit".
+
+The header must appear consistently on all pages.
+
+### Footer
+
+Include:
+
+1. Temple name.
+2. Short institutional introduction.
+3. Quick links.
+4. All major navigation links.
+5. Temple address.
+6. Verified contact details.
+7. Official website link.
+8. Social media links, only if verified.
+9. Copyright notice.
+10. Privacy policy.
+11. Terms and conditions.
+
+Use an elegant dark-maroon footer with antique-gold accents.
+
+---
+
+# 6. USER INTERFACE AND FUNCTIONALITY
+
+All interactive elements must work.
+
+Mandatory functionality:
+
+- Multi-page routing.
+- Navigation between all pages.
+- Responsive mobile menu.
+- Working CTA buttons.
+- Breadcrumb navigation.
+- Search functionality for historical content, where practical.
+- Expandable historical timeline.
+- Image lightbox.
+- Gallery category filters.
+- Festival calendar.
+- Contact form with genuine submission handling.
+- Interactive location map.
+- Back-to-top button.
+- Consistent header and footer.
+- Custom 404 page.
+
+Do not create buttons that do nothing.
+
+Do not use "#" as a substitute for working links.
+
+All internal navigation must use proper routes.
+
+---
+
+# 7. HISTORICAL CONTENT QUALITY AND RESEARCH STANDARDS
+
+This is extremely important.
+
+The website is a historical heritage project. Accuracy must take priority over impressive but unsupported claims.
+
+Use a professional historical writing style.
+
+Each dedicated page should have substantial, informative content, clear headings, explanatory paragraphs, historical context and relevant photographs.
+
+Avoid repetitive text.
+
+### Source hierarchy
+
+Prioritize:
+
+1. Official ISKCON Ghaziabad website.
+2. Official ISKCON News publications.
+3. Published temple records.
+4. ISKCON institutional publications.
+5. Primary historical documents.
+6. Reputable historical and academic publications.
+7. Reliable contemporary news archives.
+
+Use these initial research references:
+
+https://iskconghaziabad.com/
+
+https://iskconghaziabad.com/about/
+
+https://iskconnews.org/
+
+https://centers.iskcondesiretree.com/2011/06/03/ghaziabad/
+
+### Historical accuracy rules
+
+- Do not invent dates.
+- Do not invent names of temple founders or architects.
+- Do not fabricate quotes.
+- Do not confuse Raj Nagar and Wave City.
+- Distinguish historical fact from religious belief.
+- Distinguish official institutional claims from independently verified facts.
+- Mark approximate dates as approximate.
+- Verify current contact information and opening hours.
+- Mark projected project milestones as projections.
+- Include source references at the bottom of historically significant pages.
+
+Where information is unavailable, state that it requires further verification instead of inventing details.
+
+---
+
+# 8. SEO REQUIREMENTS
+
+Optimize the website for search engines.
+
+Primary keywords:
+
+- ISKCON Ghaziabad.
+- ISKCON Temple Ghaziabad.
+- Radha Madan Mohan Temple Ghaziabad.
+- ISKCON Raj Nagar.
+- Hare Krishna Temple Ghaziabad.
+- ISKCON Ghaziabad history.
+- ISKCON Ghaziabad timings.
+- ISKCON Ghaziabad festivals.
+- ISKCON Wave City Temple.
+
+Implement:
+
+- Unique page titles.
+- Unique meta descriptions.
+- Semantic HTML.
+- Proper H1, H2 and H3 hierarchy.
+- Descriptive image alt text.
+- Open Graph metadata.
+- XML sitemap.
+- Robots.txt.
+- Canonical URLs.
+- Breadcrumb structured data.
+- Appropriate Organization, WebSite and Place structured data.
+- Local SEO optimization.
+- Fast page loading.
+
+Avoid keyword stuffing.
+
+---
+
+# 9. TECHNICAL DEVELOPMENT REQUIREMENTS
+
+Use:
+
+- React.
+- TypeScript.
+- Vite.
+- React Router.
+- Tailwind CSS.
+- Lucide icons.
+- Reusable UI components.
+
+Structure the application cleanly.
+
+Suggested architecture:
+
+src/
+  components/
+    Header.tsx
+    Footer.tsx
+    Navigation.tsx
+    Hero.tsx
+    Timeline.tsx
+    ImageGallery.tsx
+    FestivalCard.tsx
+    DeityCard.tsx
+    Breadcrumbs.tsx
+  pages/
+    Home.tsx
+    About.tsx
+    History.tsx
+    SrilaPrabhupada.tsx
+    Architecture.tsx
+    Deities.tsx
+    Philosophy.tsx
+    DailyWorship.tsx
+    Festivals.tsx
+    SocialContributions.tsx
+    WaveCityProject.tsx
+    Gallery.tsx
+    Visit.tsx
+    Contact.tsx
+    NotFound.tsx
+  data/
+    historicalData.ts
+    festivalData.ts
+    worshipSchedule.ts
+    navigationData.ts
+  assets/
+  styles/
+  App.tsx
+  main.tsx
+
+Keep content data separate from presentation components wherever practical.
+
+Use reusable components to ensure consistency.
+
+Use optimized images, responsive layouts and lazy loading.
+
+Ensure that every page works independently when its URL is opened directly.
+
+Do not leave broken routes, missing images, console errors or non-functional controls.
+
+---
+
+# 10. RESPONSIVE DESIGN
+
+The website must work beautifully on:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android phones.
+- iPhones.
+
+Mobile design is particularly important.
+
+Ensure:
+
+- No horizontal overflow.
+- Readable body typography.
+- Properly sized images.
+- Touch-friendly navigation.
+- Responsive timelines.
+- Stacked cards on small screens.
+- Accessible forms.
+- Comfortable spacing.
+
+---
+
+# 11. PERFORMANCE AND ACCESSIBILITY
+
+Target strong Core Web Vitals performance.
+
+Implement:
+
+- WebP or AVIF image optimization.
+- Lazy loading.
+- Image dimensions to prevent layout shifts.
+- Semantic HTML.
+- Keyboard navigation.
+- Accessible colour contrast.
+- Form labels.
+- Descriptive buttons.
+- Alt text.
+- Reduced-motion support.
+
+Aim for excellent Lighthouse performance, accessibility, SEO and best practices scores.
+
+---
+
+# 12. CONTENT DEPTH REQUIREMENTS
+
+Do not create a website with just a few sentences on every page.
+
+Use the following approximate editorial targets:
+
+| Page | Target content |
+|---|---|
+| Home | 800–1,200 words |
+| About | 1,000–1,500 words |
+| History | 2,000–3,000 words |
+| Srila Prabhupada | 1,500–2,000 words |
+| Architecture | 1,200–1,800 words |
+| Deities | 1,500–2,000 words |
+| Philosophy | 1,800–2,500 words |
+| Daily Worship | 900–1,200 words |
+| Festivals | 1,500–2,000 words |
+| Social Contributions | 1,200–1,800 words |
+| Wave City | 1,000–1,500 words |
+| Gallery | Detailed captions and categorization |
+| Visit | 600–900 words |
+| Contact | Clear practical information |
+
+These are editorial targets, not permission to fabricate facts or repeat information unnecessarily.
+
+Where sufficient verified information is unavailable, provide a shorter accurate article and identify research gaps.
+
+---
+
+# 13. IMAGE AND VISUAL ASSET REQUIREMENTS
+
+Use authentic visual assets wherever possible.
+
+Prioritize:
+
+- Official ISKCON Ghaziabad temple photographs.
+- Authentic deity photographs.
+- Original historical photographs.
+- Official festival photographs.
+- Temple architecture photographs.
+- Approved Wave City architectural visualizations.
+
+For supplementary historical imagery, use appropriately licensed assets.
+
+Do not use AI-generated images as historical evidence.
+
+If an illustrative AI-generated visual is used, label it clearly as an illustration.
+
+Never misrepresent another ISKCON temple as the Ghaziabad temple.
+
+Create a visually rich homepage with an impressive hero image, but do not sacrifice website speed.
+
+---
+
+# 14. FINAL QUALITY ASSURANCE
+
+Before considering the website complete, perform the following checks:
+
+1. Open every navigation item.
+2. Verify that every item opens its dedicated URL.
+3. Test every CTA button.
+4. Test all internal links.
+5. Check mobile navigation.
+6. Test all page layouts.
+7. Verify historical content consistency.
+8. Verify images and captions.
+9. Test the contact form.
+10. Check that the map opens the correct location.
+11. Verify that there are no dead buttons.
+12. Check browser console errors.
+13. Test direct loading of individual routes.
+14. Check footer links.
+15. Review SEO metadata.
+
+### FINAL INSTRUCTION
+
+Do not merely give me a website design plan, wireframe or sample homepage.
+
+**Build the complete working website with all 14 dedicated pages, detailed historical content, responsive design, working navigation and functional interactions.**
+
+Start by creating the complete project structure, then implement the design system, header, footer, routing and individual pages.
+
+Do not stop after building the homepage.
+
+If the project is too large to complete in one generation, implement it in logical stages while preserving the same design system and routing architecture. Maintain a clear list of completed and pending pages.
+
+The final result should look like a professionally designed digital heritage museum for ISKCON Ghaziabad, suitable for public presentation, historical education and long-term institutional use.

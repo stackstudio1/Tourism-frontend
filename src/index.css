@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-maroon: #641E24;
+    --color-maroon-dark: #471318;
+    --color-gold: #C6A15B;
+    --color-gold-light: #DFC38A;
+    --color-sandstone: #E8D8BD;
+    --color-ivory: #FFF9EF;
+    --color-brown: #38271F;
+    --color-terracotta: #A85C42;
+    --color-white: #FFFFFF;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Lora', Georgia, Cambria, "Times New Roman", Times, serif;
+    color: #38271F;
+    background-color: #FFF9EF;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  }
+
+  .font-editorial {
+    font-family: 'Playfair Display', 'Cinzel', Georgia, serif;
+  }
+
+  .font-body {
+    font-family: 'Lora', Georgia, serif;
+  }
+
+  .font-nav {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-sanskrit {
+    font-family: 'Noto Serif Devanagari', 'Lora', serif;
+  }
+}
+
+/* Ornamental Indian manuscript and temple motifs */
+.manuscript-bg {
+  background-color: #FFF9EF;
+  background-image: 
+    radial-gradient(circle at 20% 20%, rgba(198, 161, 91, 0.07) 0%, transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(100, 30, 36, 0.04) 0%, transparent 45%);
+}
+
+.sandstone-surface {
+  background-color: #F6EFE2;
+}
+
+.arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+}
+
+.mehrob-arch {
+  border-top-left-radius: 48% 36%;
+  border-top-right-radius: 48% 36%;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.drop-cap::first-letter {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 3.35rem;
+  font-weight: 700;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.75rem;
+  margin-top: 0.2rem;
+  color: #641E24;
+}
