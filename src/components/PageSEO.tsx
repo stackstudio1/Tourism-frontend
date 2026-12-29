@@ -38,8 +38,10 @@ export const PageSEO: React.FC<PageSEOProps> = ({ title, description }) => {
     setMeta('meta[name="twitter:title"]', resolvedTitle);
     setMeta('meta[name="twitter:description"]', resolvedDescription);
 
+    const basePath = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+    const normalizedPath = pathname === '/' ? '/' : pathname;
     const canonicalEl = document.querySelector('link[rel="canonical"]');
-    const canonicalUrl = `${window.location.origin}${pathname}`;
+    const canonicalUrl = `${window.location.origin}${basePath}${normalizedPath}`;
     if (canonicalEl) {
       canonicalEl.setAttribute('href', canonicalUrl);
     }
@@ -59,7 +61,7 @@ export const PageSEO: React.FC<PageSEOProps> = ({ title, description }) => {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: `${window.location.origin}/`,
+        item: `${window.location.origin}${basePath}/`,
       },
     ];
 

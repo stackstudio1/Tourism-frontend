@@ -21,7 +21,7 @@ import { NotFound } from './pages/NotFound';
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="min-h-screen flex flex-col bg-[#FFF9EF] text-[#38271F]">
         <Header />
         <Breadcrumbs />

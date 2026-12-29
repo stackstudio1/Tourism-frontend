@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { NAVIGATION_ITEMS } from '../data/navigationData';
+import { assetUrl } from '../utils/assetUrl';
 
 export const Header: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -32,7 +33,7 @@ export const Header: React.FC = () => {
             className="flex items-center gap-2.5 font-heading text-lg sm:text-xl font-semibold tracking-wide text-[#FFF9EF] hover:text-[#DFC38A] transition-colors whitespace-nowrap shrink-0"
           >
             <img
-              src="/assets/iskcon/gzb-logo.webp"
+              src={assetUrl('/assets/iskcon/gzb-logo.webp')}
               alt="ISKCON Ghaziabad Official Lotus Emblem"
               width={36}
               height={36}

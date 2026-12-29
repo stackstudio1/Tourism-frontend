@@ -10,6 +10,7 @@ import {
   buildHeritageSvgDataUri,
 } from '../data/galleryData';
 import { SourcesCitationBlock } from '../components/SourcesCitationBlock';
+import { assetUrl } from '../utils/assetUrl';
 
 export const Gallery: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<GalleryCategory>('All Categories');
@@ -122,7 +123,7 @@ export const Gallery: React.FC = () => {
                     className="relative overflow-hidden bg-[#2A1813] cursor-pointer"
                   >
                     <img
-                      src={item.imageSrc}
+                      src={assetUrl(item.imageSrc)}
                       alt={`${item.title} – ${item.provenanceLabel}`}
                       width={800}
                       height={560}
@@ -205,7 +206,7 @@ export const Gallery: React.FC = () => {
             <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="lg:col-span-8 bg-[#140B09] flex items-center justify-center p-4 relative">
                 <img
-                  src={activeLightboxItem.imageSrc}
+                  src={assetUrl(activeLightboxItem.imageSrc)}
                   alt={activeLightboxItem.title}
                   onError={(e) => {
                     e.currentTarget.src = buildHeritageSvgDataUri(

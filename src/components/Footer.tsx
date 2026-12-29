@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowUp, MapPin, Phone, Clock, Globe } from 'lucide-react';
 import { NAVIGATION_ITEMS } from '../data/navigationData';
+import { assetUrl } from '../utils/assetUrl';
 
 export const Footer: React.FC = () => {
   const [legalModal, setLegalModal] = useState<'privacy' | 'terms' | null>(null);
@@ -176,7 +177,7 @@ export const Footer: React.FC = () => {
             </button>
             <span aria-hidden="true">·</span>
             <a
-              href="/sitemap.xml"
+              href={assetUrl('/sitemap.xml')}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-[#FFF9EF] underline underline-offset-4"

@@ -4,6 +4,7 @@ import {
   GalleryItem,
   getThemeDefaultImage,
 } from '../data/galleryData';
+import { assetUrl } from '../utils/assetUrl';
 
 interface HeritageVisualProps {
   theme: GalleryItem['visualTheme'];
@@ -37,7 +38,7 @@ export const HeritageVisual: React.FC<HeritageVisualProps> = ({
     [theme, title, plateNumber]
   );
 
-  const primarySrc = imageSrc || getThemeDefaultImage(theme);
+  const primarySrc = assetUrl(imageSrc || getThemeDefaultImage(theme));
   const resolvedSrc = imgError ? fallbackSvgUri : primarySrc;
 
   return (
